@@ -3,7 +3,7 @@ import pandas as pd
 
 st.title("Electrical Ticket Manager")
 
-tab1, tab2, tab3 = st.tabs(["To-do", "Pending", "Completed"])
+tab1, tab2, tab3 = st.tabs(["To-do", "Pending", "Done"])
 
 with tab1:
 
